@@ -8,12 +8,14 @@ The project was developed to demonstrate TCP communication, socket programming a
 
 ## Features
 
-- TCP communication between two devices over a local network.
+- TCP client-server communication between two devices over a local network.
 - User-defined server IP address and text message.
 - Server acknowledgement following receipt of a message.
 - Timestamped connection, transmission and response messages.
-- Empty-message validation, timeout protection and exception handling.
-- Socket cleanup following execution or communication errors.
+- Input validation to prevent transmission of empty messages.
+- Timeout protection.
+- Exception handling for connection failures and unexpected disconnections.
+- Automatic socket closure following successful execution or communication errors.
 
 ---
 
