@@ -107,4 +107,4 @@ The server output shows the incoming connection, the received message, the ackno
 
 ## References
 
-[Technical project report](Docs/Technical_Report.pdf) - includes the conceptual block diagram, flowcharts, pseudocode, source code and proof of execution. Academic assessment material and local file paths have been omitted from this portfolio copy.
+[Technical project report](Docs/Technical_Report.pdf) - includes the conceptual block diagram, flowcharts, pseudocode, source code and proof of execution.
